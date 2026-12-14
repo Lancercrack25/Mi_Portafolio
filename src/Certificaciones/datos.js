@@ -5,6 +5,7 @@ import web from '../assets/web.png'
 import reconocimiento from '../assets/reconocimiento.png'
 import Newp from '../assets/Newp.png'
 import Nasa from '../assets/Nasa.png'
+import Nasa2 from '../assets/Nasa 2.jpeg'
 
 export const RECONOCIMIENTOS = [
   {
@@ -33,10 +34,10 @@ export const RECONOCIMIENTOS = [
     id: 'mentor-local',
     etiqueta: 'Mentoría',
     titulo: 'NASA Space Apps Challenge',
-    imagen: '',
+    imagen: Nasa2,
     emisor: 'NASA',
     rol: 'Mentor local',
-    detalle: 'Hackatón internacional de la NASA en el que participé como mentor local de la zona de Guadalajara, en el cual este año pude brindar apoyo y asesoria a los participantes que me requerian para que asi estos puedan desarrollar sus proyectos que presentaron para la nasa.',
+    detalle: 'Hackatón internacional de la NASA en el que participé como mentor local de la zona de Guadalajara, el cual gracias a mi experiencia y conocimientos pude brindar apoyo y asesoria a los participantes que me requerian para que asi estos puedan desarrollar sus proyectos que presentaron para la nasa.',
     anio: '2026',
     enlace: '',
   },
